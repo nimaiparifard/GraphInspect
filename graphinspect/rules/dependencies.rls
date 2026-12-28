@@ -1,0 +1,3 @@
+reachable(?source, ?target) :- depends_on(?source, ?target).
+reachable(?source, ?target) :- reachable(?source, ?via), depends_on(?via, ?target).
+@export reachable :- csv{}.

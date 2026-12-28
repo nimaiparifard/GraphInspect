@@ -1,0 +1,2 @@
+violation(?source, ?target) :- reachable(?source, ?target), forbidden_dependency(?source, ?target).
+@export violation :- csv{}.

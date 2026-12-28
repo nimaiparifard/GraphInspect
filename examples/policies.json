@@ -1,0 +1,10 @@
+{
+  "forbidden_dependencies": [
+    {"source": "payment", "target": "legacy", "reason": "Payment must stay independent of the legacy authentication bridge."},
+    {"source": "orders", "target": "legacy", "reason": "Order processing must not depend on the authentication bridge."},
+    {"source": "api", "target": "legacy", "reason": "The public API may only use supported components."},
+    {"source": "reports", "target": "auth", "reason": "Reporting must remain independent of authentication."},
+    {"source": "database", "target": "auth", "reason": "Storage must not import authentication."},
+    {"source": "payment", "target": "database", "reason": "Payment must not access the order database."}
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "forbidden_dependencies": [
+    {
+      "source": "graphinspect.model",
+      "target": "graphinspect.cli",
+      "reason": "The data model must remain independent of the command-line interface."
+    },
+    {
+      "source": "graphinspect.extraction",
+      "target": "graphinspect.llm",
+      "reason": "AST extraction must remain deterministic and independent of a language model."
+    },
+    {
+      "source": "graphinspect.reasoning",
+      "target": "graphinspect.llm",
+      "reason": "Symbolic inference must remain available without a language model."
+    }
+  ]
+}
